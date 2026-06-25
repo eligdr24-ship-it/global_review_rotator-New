@@ -1,0 +1,32 @@
+{
+  "name": "global-review-rotator",
+  "version": "1.0.0",
+  "description": "A responsive SaaS MVP for managing global review assignment rotation.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eligdr24-ship-it/global_review_rotator-New.git"
+  },
+  "keywords": [
+    "reviews",
+    "rotation",
+    "dashboard",
+    "saas"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/eligdr24-ship-it/global_review_rotator-New/issues"
+  },
+  "homepage": "https://github.com/eligdr24-ship-it/global_review_rotator-New#readme",
+  "devDependencies": {
+    "vite": "^8.1.0"
+  }
+}
